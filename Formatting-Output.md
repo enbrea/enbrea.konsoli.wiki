@@ -137,7 +137,7 @@ Console.ForegroundColor
 Console.BackgroundColor
 ```
 
-Konsoli restores these configured defaults after writing colored output.
+Enbrea.Konsoli restores these configured defaults after writing colored output.
 
 ## Localization
 
