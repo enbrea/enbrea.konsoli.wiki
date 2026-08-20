@@ -192,4 +192,4 @@ The final status uses `ProgressResult.Failed`.
 
 Interactive progress updates use cursor movement when standard output is connected to a console.
 
-When `Console.IsOutputRedirected` is `true`, Konsoli suppresses the in-place progress-value rendering and cursor manipulation. The progress message and final status can therefore still be used in redirected or non-interactive output.
+When `Console.IsOutputRedirected` is `true`, Enbrea.Konsoli suppresses the in-place progress-value rendering and cursor manipulation. The progress message and final status can therefore still be used in redirected or non-interactive output.
