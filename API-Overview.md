@@ -61,9 +61,9 @@ Defines how numeric progress values are displayed.
 
 Available values are:
 
-+ `ProgressUnit.Percent` — displays progress as a percentage
-+ `ProgressUnit.Count` — displays a numeric count
-+ `ProgressUnit.FileSize` — displays progress measured in bytes using file-size formatting
++ `ProgressUnit.Percent`: Displays progress as a percentage.
++ `ProgressUnit.Count`: Displays a numeric count.
++ `ProgressUnit.FileSize`: Displays progress measured in bytes using file-size formatting.
 
 See [[Progress Reporting]].
 
