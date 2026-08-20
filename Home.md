@@ -10,7 +10,7 @@ It supports:
 * custom formatted progress values
 * successful, canceled and failed progress results
 * configurable labels, formats and colors
-* [output redirection](https://learn.microsoft.com/en-us/dotnet/api/Console.isoutputredirected)
+* [output redirection](https://learn.microsoft.com/en-us/dotnet/api/system.console.isoutputredirected)
 * optional logging through [Microsoft.Extensions.Logging.ILogger](https://learn.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger)
 
 ## Installation
