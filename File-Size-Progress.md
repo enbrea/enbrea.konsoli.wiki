@@ -20,13 +20,13 @@ console.FinishProgress(10 * 1024 * 1024);
 
 File-size progress always receives its numeric values as bytes.
 
-For small values, Konsoli displays the raw byte count:
+For small values, Enbrea.Konsoli displays the raw byte count:
 
 ```text
 512 Bytes
 ```
 
-For values of at least 1024 bytes, Konsoli also adds a human-readable representation using the most appropriate unit:
+For values of at least 1024 bytes, Enbrea.Konsoli also adds a human-readable representation using the most appropriate unit:
 
 ```text
 1536 Bytes (1.5 KB)
