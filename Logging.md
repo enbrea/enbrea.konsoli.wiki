@@ -69,7 +69,7 @@ public sealed class ImportService
 
 Konsoli is not coupled to Serilog, but a Serilog-backed Microsoft logger can be supplied because the library depends only on `Microsoft.Extensions.Logging.Abstractions`.
 
-The demo project uses `Serilog.Extensions.Logging`:
+The demo project uses [Serilog.Extensions.Logging](https://github.com/serilog/serilog):
 
 ```csharp
 using Serilog;
