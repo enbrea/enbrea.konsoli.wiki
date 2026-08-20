@@ -98,6 +98,6 @@ var console = new ConsoleWriter(ProgressUnit.FileSize)
 
 The same configured strings are used for both the raw byte label and the automatically selected human-readable unit.
 
-This also makes file-size progress consistent with the other translatable Konsoli labels such as `InformationLabel`, `SuccessLabel`, `WarningLabel`, `ErrorLabel`, `Ok`, `Canceled` and `Failed`.
+This also makes file-size progress consistent with the other translatable Enbrea.Konsoli labels such as `InformationLabel`, `SuccessLabel`, `WarningLabel`, `ErrorLabel`, `Ok`, `Canceled` and `Failed`.
 
 See [[Formatting Output]] for the complete string configuration model.
