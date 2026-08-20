@@ -18,7 +18,7 @@ var console = new ConsoleWriter(
     logger);
 ```
 
-Konsoli does not configure logging providers itself. The application controls where `ILogger` events are written.
+Enbrea.Konsoli does not configure logging providers itself. The application controls where `ILogger` events are written.
 
 ## Log levels
 
@@ -67,7 +67,7 @@ public sealed class ImportService
 
 ## Using Serilog through `ILogger`
 
-Konsoli is not coupled to [Serilog](https://github.com/serilog/serilog), but a Serilog-backed Microsoft logger can be supplied because the library depends only on `Microsoft.Extensions.Logging.Abstractions`.
+Enbrea.Konsoli is not coupled to [Serilog](https://github.com/serilog/serilog), but a Serilog-backed Microsoft logger can be supplied because the library depends only on `Microsoft.Extensions.Logging.Abstractions`.
 
 The sample uses `Serilog.Extensions.Logging`:
 
