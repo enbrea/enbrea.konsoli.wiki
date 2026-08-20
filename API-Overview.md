@@ -19,7 +19,7 @@ Use it to:
 
 For practical usage, see:
 
-+ [[Getting Started]]
++ [[Home]]
 + [[Writing Console Output]]
 + [[Progress Reporting]]
 + [[Logging]]
