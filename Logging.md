@@ -67,9 +67,9 @@ public sealed class ImportService
 
 ## Using Serilog through `ILogger`
 
-Konsoli is not coupled to Serilog, but a Serilog-backed Microsoft logger can be supplied because the library depends only on `Microsoft.Extensions.Logging.Abstractions`.
+Konsoli is not coupled to [Serilog](https://github.com/serilog/serilog), but a Serilog-backed Microsoft logger can be supplied because the library depends only on `Microsoft.Extensions.Logging.Abstractions`.
 
-The demo project uses [Serilog](https://github.com/serilog/serilog):
+The sample uses `Serilog.Extensions.Logging`:
 
 ```csharp
 using Serilog;
