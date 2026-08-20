@@ -1,6 +1,6 @@
 # Logging
 
-Enbrea.Konsoli can forward its output to the standard `Microsoft.Extensions.Logging.ILogger` abstraction. Logging is optional. If no logger is supplied, Konsoli uses `NullLogger<ConsoleWriter>` internally.
+Enbrea.Konsoli can forward its output to the standard `Microsoft.Extensions.Logging.ILogger` abstraction. Logging is optional. If no logger is supplied, Enbrea.Konsoli uses `NullLogger<ConsoleWriter>` internally.
 
 ## Supplying a logger
 
