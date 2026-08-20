@@ -18,7 +18,7 @@ It supports:
 Install the package from [NuGet](https://www.nuget.org/packages/Enbrea.Konsoli) using the .NET CLI:
 
 ``` bash
-dotnet add package Enbrea.SemVer
+dotnet add package Enbrea.Konsoli
 ```
 
 Or using the Package Manager Console in Visual Studio:
