@@ -47,13 +47,13 @@ using Enbrea.Konsoli;
 
 For the common case, create a `ConsoleWriter` with the parameterless constructor. It uses `ProgressUnit.Percent` by default:
 
-```csharp
+``` csharp
 var console = new ConsoleWriter();
 ```
 
 You can then write ordinary callouts directly:
 
-```csharp
+``` csharp
 console.Information("Application started");
 console.Success("Configuration loaded");
 console.Warning("Using fallback configuration");
@@ -85,14 +85,14 @@ catch
 
 Captions and ordinary messages can be used alongside progress reporting:
 
-```csharp
+``` csharp
 console.Caption("Import");
 console.Information("Opening source file");
 ```
 
 Most methods return the current `ConsoleWriter`, so output calls can also be chained:
 
-```csharp
+``` csharp
 console
     .Success("Import completed")
     .Message("100 records imported")
@@ -103,18 +103,18 @@ See [[Configuration Basics]] for the available constructors and progress setting
 
 ## Using Enbrea.Konsoli
 
-* [[Configuration Basics]]
-* [[Writing Console Output]]
-* [[Progress Reporting]]
-* [[Formatting Output]]
-* [[Logging]]
++ [[Configuration Basics]]
++ [[Writing Console Output]]
++ [[Progress Reporting]]
++ [[Formatting Output]]
++ [[Logging]]
 
 ## Advanced Topics
 
-* [[File Size Progress]]
-* [[API Overview]]
++ [[File Size Progress]]
++ [[API Overview]]
 
 ## Releases
 
-* [NuGet](https://www.nuget.org/packages/Enbrea.Konsoli/)
-* [Changelog](https://github.com/enbrea/enbrea.konsoli/blob/main/CHANGELOG.md)
++ [Enbrea.Konsoli on NuGet](https://www.nuget.org/packages/Enbrea.Konsoli/)
++ [Changelog](https://github.com/enbrea/enbrea.konsoli/blob/main/CHANGELOG.md)
