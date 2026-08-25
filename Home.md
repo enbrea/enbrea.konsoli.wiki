@@ -1,4 +1,4 @@
-# Enbrea.Konsoli
+## Introduction
 
 **Enbrea.Konsoli** is a small .NET library for writing nicely formatted messages and visualising progress in console applications.
 
